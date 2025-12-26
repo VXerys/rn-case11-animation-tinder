@@ -1,15 +1,8 @@
-import AnimatedButton from '@/components/ButtonAnimated'
+import TinderSwiper from '@/components/TinderSwiper'
 import React from 'react'
-import { View } from 'react-native'
 
 const Home = () => {
-  return (
-    <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-      {/* <Text>Home</Text>
-      <Link href="/profile">Open Profile</Link> */}
-      <AnimatedButton />
-    </View>
-  )
+  return <TinderSwiper />
 }
 
 export default Home
